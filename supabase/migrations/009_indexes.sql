@@ -1,0 +1,16 @@
+create index memberships_user_id_idx on memberships(user_id);
+create index clients_organization_id_idx on clients(organization_id);
+create index client_contacts_client_id_idx on client_contacts(client_id);
+create index deliverables_organization_stage_idx on deliverables(organization_id, stage);
+create index deliverables_client_id_idx on deliverables(client_id);
+create index evidence_items_client_id_idx on evidence_items(client_id);
+create index evidence_items_deliverable_id_idx on evidence_items(deliverable_id);
+create index approval_requests_client_status_idx on approval_requests(client_id, status);
+create index revenue_ledger_entries_client_id_idx on revenue_ledger_entries(client_id);
+create index subscriptions_stripe_customer_id_idx on subscriptions(stripe_customer_id);
+create index subscriptions_stripe_subscription_id_idx on subscriptions(stripe_subscription_id);
+create index integrations_organization_provider_idx on integrations(organization_id, provider);
+create index reports_client_status_idx on reports(client_id, status);
+create index reports_shared_slug_idx on reports(shared_slug);
+create index client_portal_links_slug_idx on client_portal_links(slug);
+create index audit_events_organization_created_idx on audit_events(organization_id, created_at desc);

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clientops-revenue-os-michaelunkai.netlify.app/sitemap.xml

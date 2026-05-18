@@ -1,0 +1,46 @@
+.portal-page {
+  min-height: 100vh;
+  background: #fffaf1;
+  color: var(--color-text-dark);
+  padding: 28px 16px;
+}
+
+.portal-sheet {
+  width: min(980px, 100%);
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-soft);
+  padding: 28px;
+}
+
+.portal-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+}
+
+.print-section {
+  break-inside: avoid;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+
+  .portal-page {
+    padding: 0;
+  }
+
+  .portal-sheet {
+    box-shadow: none;
+    border: 0;
+  }
+}
