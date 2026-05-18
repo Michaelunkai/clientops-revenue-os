@@ -186,6 +186,31 @@ If Netlify CLI has global install issues, use `npx netlify-cli`.
 
 This repository ships with real implementation boundaries and no secrets. Supabase, Stripe, GitHub, and Netlify provider credentials must be configured by the operator before production customer data and live billing are used.
 
+## Verification Proof
+
+Latest verified production URL:
+
+`https://clientops-revenue-os-michaelunkai.netlify.app`
+
+Initial verified Netlify deploy:
+
+`6a0b52f6e4ba19c0496868fe`
+
+Local verification passed:
+
+- `npm run lint`
+- `npm run typecheck`
+- `npm run test:run` with 10 unit/integration tests passing.
+- `npm run build`
+- `npm run test:e2e` with 18 Playwright tests passing across desktop Chromium and mobile emulation.
+- `npm audit --audit-level=moderate --omit=dev` with 0 vulnerabilities.
+
+Production verification passed:
+
+- Homepage returned HTTP 200.
+- `/api/health` returned HTTP 200 and safe service status.
+- Live Playwright E2E passed 18/18 tests against the production URL.
+
 ## Roadmap
 
 - Complete Supabase-backed CRUD wiring beyond the local workspace adapter.
